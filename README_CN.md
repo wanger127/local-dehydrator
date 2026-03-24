@@ -230,7 +230,9 @@ local-dehydrator/
 
 > **Zero-Code GUI** — 拖拽即用。无需配置 Python 环境，无需记忆命令，只有纯粹的效率。
 >
-> 👉 [获取 Pro 版内测名额 / 商业版咨询](https://github.com/wanger127/local-dehydrator/issues/1)
+> **申请 Pro 版内测 / 行业合作：**
+> 👉 [请填写内测申请登记表 (Waitlist)](https://jsj.top/f/EBtfLs)
+> *我们将优先联络业务契合度高且有明确项目背景的伙伴。*
 
 ---
 
@@ -242,9 +244,19 @@ local-dehydrator/
 - **智库级交付物** — 自动生成 4 个维度、麦肯锡风格的横版专业 PDF 报告，精准击中政府与投资方的决策点。
 - **行业逻辑库** — 基于 5000+ 顶尖文旅案例脱水后的逻辑骨架，辅助你的空间叙事与产品策划。
 
-> 👉 [预约 1 对 1 演示 / 获取行业解决方案](https://github.com/wanger127/local-dehydrator/issues/1)
+> 👉 [预约 1 对 1 演示 / 获取行业解决方案](https://jsj.top/f/EBtfLs)
 
 ---
+
+## Contact
+
+| 渠道 | 联系方式 |
+|------|----------|
+| Email | dmxm393@gmail.com |
+| WhatsApp | +8613717953935 |
+| WeChat | hooo_fox |
+| Waitlist | [Pro 版内测申请](https://jsj.top/f/EBtfLs) |
+| GitHub | [Issue #1](https://github.com/wanger127/local-dehydrator/issues/1) |
 
 ## Contributing
 

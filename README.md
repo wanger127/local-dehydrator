@@ -225,7 +225,9 @@ Built for lawyers, consultants, and non-tech experts.
 
 > **Zero-Code GUI** — Drag and drop interface. No Python, no terminal, just results.
 >
-> 👉 [Get Pro Early Access / Apply for Beta](https://github.com/wanger127/local-dehydrator/issues/1)
+> **Apply for Pro Beta / Industry Partnership:**
+> 👉 [Fill out the Waitlist Form](https://jsj.top/f/EBtfLs)
+> *We prioritize partners with clear project backgrounds and strong business fit.*
 
 ---
 
@@ -237,9 +239,19 @@ If you are handling large-scale tourism planning, "Dehydration" is only the firs
 - **Consulting-Grade Deliverables** — Automatically generate 4 distinct, McKinsey-style PDF reports tailored for investors and government stakeholders.
 - **Industry Logic Vault** — Leverage our proprietary library of 5,000+ top-tier cases to guide your spatial and strategic storytelling.
 
-> 👉 [Request a Private Demo / Strategic Consulting](https://github.com/wanger127/local-dehydrator/issues/1)
+> 👉 [Request a Private Demo / Strategic Consulting](https://jsj.top/f/EBtfLs)
 
 ---
+
+## Contact
+
+| Channel | Info |
+|---------|------|
+| Email | dmxm393@gmail.com |
+| WhatsApp | +8613717953935 |
+| WeChat | hooo_fox |
+| Waitlist | [Pro Beta Application](https://jsj.top/f/EBtfLs) |
+| GitHub | [Issue #1](https://github.com/wanger127/local-dehydrator/issues/1) |
 
 ## Contributing
 
