@@ -1,0 +1,57 @@
+# Pro 版本（闭源，不上 GitHub）
+pro/
+
+# Secrets — 所有环境变量文件
+.env
+*.env
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+.claude/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+.venv/
+.pytest_cache/
+
+# Temp review files
+codebase_for_review.txt
+
+# === DATA SAFETY: 以下为生死底线，绝对禁止推上 GitHub ===
+
+# 金库：高保真提取结果（含真实金额、案号、联系方式）
+vault_local/*
+!vault_local/.gitkeep
+# 净室：脱敏后的安全导出（虽已脱敏，仍含业务上下文）
+vault_sanitized/*
+!vault_sanitized/.gitkeep
+# 用户投入的原始文档
+input/*
+!input/.gitkeep
+# 旧格式数据目录
+staging/
+vector_store/*
+!vector_store/.gitkeep
+data/cases/
+data/cases_cloud/
+
+# Demo 录制用临时文件
+demo_input/
+
+# 运行状态文件
+.dehydrator_state.json
+.dehydrator_manifest.json
+
+# 错误日志
+dehydrator.log
+
+# 客户原始文档 — 绝对不能泄露
+*.pdf
+*.docx

@@ -1,0 +1,9 @@
+# Core dependencies (extract + sanitize workflow)
+pdfplumber>=0.11.0        # PDF text extraction
+python-docx>=1.1.0        # Word document parsing
+tqdm>=4.66.0              # Progress bars
+
+# Optional: local vector search (embedder.py)
+# Uncomment if you need `embed` functionality:
+# numpy>=1.24.0
+# faiss-cpu>=1.7.4
